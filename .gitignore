@@ -1,0 +1,10 @@
+# REDS raw archive and extracted source videos
+/03_队友交接/val_sharp.zip
+/02_A数据/data/reds/
+
+# Full handoff is available as a GitHub Release asset
+/03_队友交接/vsr_A-data.zip
+
+# Local Python runtime files
+__pycache__/
+*.py[cod]

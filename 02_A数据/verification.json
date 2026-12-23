@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "reds": {
+    "videos": {
+      "train": 22,
+      "val": 4,
+      "test": 4
+    },
+    "frames": 3000,
+    "windows": {
+      "train": 2156,
+      "val": 392,
+      "test": 392
+    },
+    "unique_window_ids": 2940,
+    "decoded_windows": 3,
+    "seed": 13
+  },
+  "fixture": {
+    "samples": 2,
+    "blocked_union_ratio": 0.17410714285714285
+  },
+  "controlled": {
+    "sources": 50,
+    "samples": 600,
+    "per_source": 12,
+    "source_groups": {
+      "reds": 4,
+      "extra": 46
+    },
+    "axes": {
+      "x": 25,
+      "y": 25
+    },
+    "originals_hash_and_crop_checked": {
+      "reds": 4,
+      "extra": 46
+    },
+    "originals_unavailable": 0
+  }
+}
